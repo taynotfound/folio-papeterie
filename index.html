@@ -145,6 +145,10 @@
         <p class="hero-since"><svg class="ico" aria-hidden="true"><use href="#i-hourglass-half"/></svg> seit 1985</p>
         <h1>Mehr als nur ein <em class="hand-underline">Schreibwaren&shy;geschäft.<svg viewBox="0 0 420 16" aria-hidden="true" preserveAspectRatio="none"><path d="M 8 9 C 60 5, 130 12, 200 8 C 270 4, 340 11, 412 7" fill="none" stroke="#8b2020" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg></em></h1>
         <p class="hero-sub">Bei uns finden Sie nicht nur was Sie brauchen, sondern auch was Sie mögen. Schauen Sie doch mal vorbei.</p>
+        <a href="#besuch" class="advent-notice" id="advent-notice" data-until="2026-12-19">
+          <svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg>
+          <span><strong>Adventssamstage bis 18 Uhr geöffnet</strong><small>28.11. · 5.12. · 12.12. · 19.12.</small></span>
+        </a>
         <div class="hero-ctas">
           <a href="#besuch" class="btn-primary"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Uns besuchen</a>
           <a href="#galerie" class="hero-link">Zur Galerie <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
@@ -362,6 +366,13 @@
     </div>
   </footer>
 
+  <script>
+    // Hide the Advent notice once the last Adventssamstag has passed.
+    (function () {
+      var n = document.getElementById('advent-notice');
+      if (n && new Date() > new Date(n.dataset.until + 'T23:59:59')) n.remove();
+    })();
+  </script>
   <script src="app.js" defer></script>
   <script src="winter.js" defer></script>
   <script>
