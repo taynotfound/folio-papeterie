@@ -287,3 +287,7 @@ html[data-theme="winter"] .winterfenster h2::before { color: #d6b877; }
   .wf-fig--door .wf-frame { max-width: 88%; margin: 0 auto; }
 }
 @media (prefers-reduced-motion: reduce) { .wf-img, .wf-img:hover { transition: none; transform: none; } }
+
+html[data-theme="winter"] .advent-notice { border-color: rgba(176,141,76,.7); background: rgba(255,255,255,.6); }
+html[data-theme="winter"] .advent-notice strong { color: var(--red); font-family: var(--ff-serif); font-size: 1.1rem; font-weight: 600; }
+html[data-theme="winter"] .advent-notice .ico { color: var(--gold); }
